@@ -22,9 +22,9 @@
 ***
 
 ## 软件简介（Software Profile）
-软件开发语言选用E语言，E语言易于上手，简易好理解。软件后期将考虑转至C#编写。
+软件开发语言选用C#语言
 
-Software development language selected E language, E language is easy to start, simple and good understanding.The software will be considered to transfer to C# writing later.
+Software development language selected C# language.
 
 <p align="center">
    <a href="https://ifdian.net/a/baiyun_com"target="_blank"><img src="https://img.shields.io/badge/爱发电-ifadian-blue?style=for-the-badge" alt="赞助我们"border="0"></a>
